@@ -219,7 +219,7 @@ with hero_col:
         st.metric(
             "Stakeholders Engaged",
             "8",
-            "Departments and Functions",
+            "Departments & Functions",
             delta_color="off",
         )
 
