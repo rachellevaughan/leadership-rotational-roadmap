@@ -22,13 +22,13 @@ Rather than treating rotations as four independent assignments, the application 
 
 ### ▶ Live Interactive Demo
 
-**[Launch the Leadership Rotational Roadmap](INSERT_LIVE_DEMO_LINK)**
+**https://leadership-rotational-roadmap.streamlit.app/**
 
 Explore the full interactive experience directly in your browser. No installation or technical knowledge is required.
 
 ### 💻 GitHub / Source Code
 
-**[View the Project on GitHub](INSERT_GITHUB_LINK)**
+**https://github.com/rachellevaughan/leadership-rotational-roadmap**
 
 Explore the application architecture, methodology, assumptions, and source code.
 
