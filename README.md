@@ -39,6 +39,9 @@ Explore the application architecture, methodology, assumptions, and source code.
 ![Leadership Rotational Roadmap Preview](assets/INSERT_PREVIEW_IMAGE_NAME.png)
 
 *Interactive roadmap for evaluating rotational experiences through the lens of long-term leadership development.*
+<img width="1525" height="927" alt="Screenshot 2026-08-16 at 11 02 03 AM" src="https://github.com/user-attachments/assets/00e16e16-3640-4768-b7d8-2d96b678c2c8" />
+<img width="1532" height="923" alt="Screenshot 2026-08-16 at 11 02 51 AM" src="https://github.com/user-attachments/assets/7587f762-e0b9-4a6e-8309-f9328db3cb5d" />
+
 
 ---
 
@@ -365,22 +368,6 @@ The Leadership Rotational Roadmap is ultimately an exploration of how early-care
 
 ---
 
-# 🔗 Experience the Leadership Rotational Roadmap
-
-### ▶ Live Interactive Demo
-
-**[Launch the Interactive App](INSERT_LIVE_DEMO_LINK)**
-
-### 💻 GitHub
-
-**[Explore the Source Code](INSERT_GITHUB_LINK)**
-
-### 🖼️ Preview
-
-![Leadership Rotational Roadmap](assets/INSERT_PREVIEW_IMAGE_NAME.png)
-
----
-
 # About the Creator
 
 **Rachelle Vaughan**
@@ -389,9 +376,9 @@ Smith School of Business, Queen's University
 
 Interested in the intersection of **strategy, analytics, finance, technology, commercial decision-making, and enterprise leadership**.
 
-**LinkedIn:** [Connect with me](INSERT_LINKEDIN_LINK)
+**LinkedIn:** [Connect with me] https://www.linkedin.com/in/rachellevaughan/
 
-**GitHub:** [View my portfolio](INSERT_GITHUB_PROFILE_LINK)
+**GitHub:** [View my portfolio] https://github.com/rachellevaughan/
 
 ---
 
